@@ -35,7 +35,7 @@ I plan to continuously improve these projects and add new ones as I learn.
 ---
 
 ## 📫 Connect With Me
-- LinkedIn: 
+- LinkedIn: www.linkedin.com/in/arpita-anand-68612a3a3
 - Email: mailto:anandarpita2020@gmail.com
 
 
