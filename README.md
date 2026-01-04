@@ -27,8 +27,8 @@ Currently learning:
 
 ## 📌 Projects
 - Blood Donation Management System (academic project)
-- Library Management System (academic project)
-- Supply Chain Frontend Project
+- Library Management System (DBMS mini-project using SQL & Streamlit)
+- Supply Chain Frontend Project (HTML & CSS)
 
 I plan to continuously improve these projects and add new ones as I learn.
 
