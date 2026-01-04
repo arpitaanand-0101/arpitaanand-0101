@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Arpita
 
-<!--
-**arpitaanand-0101/arpitaanand-0101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student  
+🌱 Beginner in web development, currently learning step by step
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+I’m a Computer Science student who is starting my journey in software and web development.
+
+I have worked on a few academic mini-projects as part of my college coursework and am now focusing on learning the fundamentals properly by building small projects and improving my skills consistently.
+
+Currently learning:
+- HTML
+- CSS (next)
+- JavaScript (planned)
+
+---
+
+## 🛠️ Skills (Learning)
+- HTML
+- Basic CSS
+- Programming fundamentals
+- Git & GitHub (learning)
+
+---
+
+## 📌 Projects
+- Blood Donation Management System (academic project)
+- Library Management System (academic project)
+- Supply Chain Frontend Project
+
+I plan to continuously improve these projects and add new ones as I learn.
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: 
+- Email: mailto:anandarpita2020@gmail.com
+
+
